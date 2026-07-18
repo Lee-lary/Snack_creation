@@ -1,0 +1,43 @@
+# Exact whitelist relative to github_public_archive/
+# Do not replace this list with recursive staging.
+
+.gitignore
+DATA_POLICY.md
+EXCLUDED_FILES.md
+LARGE_FILES.md
+LICENSE
+README.md
+REPRODUCIBILITY.md
+RISK_REPORT.md
+SKILL_MIGRATION.md
+THIRD_PARTY_NOTICES.md
+UPLOAD_FILELIST.txt
+UPLOAD_MANIFEST.md
+docs/consumer-insights.md
+docs/methodology/ecommerce-reviews.md
+docs/methodology/xhs-public-content.md
+docs/product-opportunity.md
+docs/project-retrospective.md
+examples/config.example.json
+examples/synthetic_ecommerce_reviews.csv
+examples/synthetic_social_notes.csv
+requirements/README.md
+scripts/aggregate_social_signals.py
+scripts/classify_review_signals.py
+tests/test_analysis_scripts.py
+tests/test_skill_distribution.py
+
+# Public reusable Skills under Apache-2.0
+skills/README.md
+skills/playwrightcli-ecommerce-crawler/SKILL.md
+skills/playwrightcli-ecommerce-crawler/agents/openai.yaml
+skills/playwrightcli-ecommerce-crawler/references/file-organization.md
+skills/playwrightcli-ecommerce-crawler/references/platform-playbook.md
+skills/playwrightcli-jingdong-save-comments/SKILL.md
+skills/playwrightcli-jingdong-save-comments/agents/openai.yaml
+skills/playwrightcli-jingdong-save-comments/references/troubleshooting.md
+skills/playwrightcli-jingdong-save-comments/scripts/scrape-jingdong-comments.cjs
+skills/playwrightcli-taobao-save-comments/SKILL.md
+skills/playwrightcli-taobao-save-comments/agents/openai.yaml
+skills/playwrightcli-taobao-save-comments/references/troubleshooting.md
+skills/playwrightcli-taobao-save-comments/scripts/scrape-taobao-comments.cjs

@@ -1,0 +1,7 @@
+record_id,topic,likes,collects,comments,shares
+synthetic-001,文化母题,120,45,18,9
+synthetic-002,文化母题,55,20,7,3
+synthetic-003,地域美食,90,36,12,5
+synthetic-004,地域美食,42,11,6,2
+synthetic-005,地方食材,150,70,22,11
+synthetic-006,地方食材,64,28,8,4

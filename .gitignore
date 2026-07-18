@@ -1,0 +1,56 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*
+*secrets*
+*storage-state*
+*.har
+
+# Browser and login state
+**/*chrome-profile*/
+**/*browser-profile*/
+**/User Data/
+**/.playwright/
+**/.playwright-cli/
+**/auth.json
+**/cookies.json
+**/login*.png
+**/*qrcode*
+
+# Raw and derived user content
+data/
+raw/
+crawler_outputs/
+**/*comments_raw*
+**/*notes_raw*
+**/*.jsonl
+
+# Runtime outputs
+work/
+logs/
+*.log
+*.tmp
+*.bak
+__pycache__/
+*.py[cod]
+node_modules/
+.venv/
+.uv-cache/
+
+# Presentations and proprietary office artifacts
+*.ppt
+*.pptx
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.inspect.ndjson
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

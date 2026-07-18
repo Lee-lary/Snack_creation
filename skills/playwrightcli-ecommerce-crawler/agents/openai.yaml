@@ -1,0 +1,4 @@
+interface:
+  display_name: "E-commerce Review Crawler"
+  short_description: "Coordinate privacy-minimized Taobao/Tmall and JD review collection."
+  default_prompt: "Use $playwrightcli-ecommerce-crawler to plan and coordinate a small, checkpointed ecommerce review collection."

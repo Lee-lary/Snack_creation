@@ -1,0 +1,9 @@
+{
+  "social_heat_weights": {
+    "likes": 1.0,
+    "collects": 1.5,
+    "comments": 2.0,
+    "shares": 2.0
+  },
+  "notes": "Example only. Keep real data and login state outside the repository."
+}

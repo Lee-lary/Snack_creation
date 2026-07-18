@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jingdong Comment Scraper"
+  short_description: "Save privacy-minimized JD.com product reviews to CSV."
+  default_prompt: "Use $playwrightcli-jingdong-save-comments to collect a small authorized sample and save only the minimum review fields."

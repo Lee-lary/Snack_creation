@@ -1,0 +1,4 @@
+interface:
+  display_name: "Taobao/Tmall Comment Scraper"
+  short_description: "Save privacy-minimized Taobao/Tmall product reviews to CSV."
+  default_prompt: "Use $playwrightcli-taobao-save-comments to collect a small authorized sample and save only the minimum review fields."
